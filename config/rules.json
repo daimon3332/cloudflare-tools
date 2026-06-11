@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "active": "hk-jp-sg-default",
+  "rules": [
+    {
+      "id": "hk-jp-sg-default",
+      "name": "港日新默认",
+      "regions": ["HKG", "SIN", "TPE", "NRT", "KIX"],
+      "quota": {
+        "HKG": "all",
+        "SIN": "all",
+        "TPE": "all",
+        "NRT": "all",
+        "KIX": "all"
+      }
+    }
+  ]
+}

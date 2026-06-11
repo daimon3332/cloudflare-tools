@@ -1,0 +1,45 @@
+# Dependencies
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+dist/
+build/
+
+# Runtime data and exports
+data/exports/
+data/results/
+*.log
+*.pid
+
+# Python cache / virtual env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local env
+.env
+.env.*
+!.env.example
+
+# Tool/cache files
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local invalid config backups
+config/rules.invalid.*.json
+
+# Temporary plans / notes
+plan.md
+plan.nd
+.research/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
