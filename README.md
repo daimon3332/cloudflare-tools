@@ -2,7 +2,29 @@
 
 ## 如何使用
 
-### 1. 安装依赖
+### 1. 一键启动（推荐）
+
+双击或在 PowerShell 中运行：
+
+```bat
+start.bat
+```
+
+脚本会自动安装缺失依赖、寻找高位可用端口、启动后端和前端，并打开浏览器。
+
+停止服务：
+
+```bat
+stop.bat
+```
+
+实际端口会写入：
+
+```text
+data/runtime/ports.txt
+```
+
+### 2. 手动安装依赖
 
 后端：
 
@@ -18,7 +40,7 @@ cd D:\cloudflare-tools\frontend
 npm install
 ```
 
-### 2. 开发模式运行
+### 3. 手动开发模式运行
 
 启动后端：
 
@@ -40,7 +62,15 @@ npm run dev
 http://127.0.0.1:5173/
 ```
 
-### 3. 生产模式运行
+如果后端不使用 `8000`，前端开发代理可通过环境变量指定：
+
+```powershell
+cd D:\cloudflare-tools\frontend
+$env:VITE_BACKEND_URL="http://127.0.0.1:18000"
+npm run dev
+```
+
+### 4. 手动生产模式运行
 
 先构建前端：
 
